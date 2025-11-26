@@ -8,3 +8,5 @@ FCS_extended Plugin DLLs are loaded from mod directories. A JSON config file nam
 ```
 
 There is currently no system for disabling plugins, if you want to disable a plugin, rename or modify the `FCS_extended.json` file for the mod that contains the plugin.
+
+Example plugins can be found in the [KenshiLib_Examples repo](https://github.com/BFrizzleFoShizzle/KenshiLib_Examples/tree/master) in projects named `*_FCS`.
